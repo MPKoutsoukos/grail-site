@@ -1,4 +1,4 @@
-﻿# grail-site
+# grail-site
 
 The website for [grail](https://github.com/MPKoutsoukos/grail), at **https://grailnotebook.com**: the home page
 (the grail method, its history, the app, downloads) and the privacy policy the apps link to. Static files only,
@@ -28,7 +28,7 @@ Mail records for the domain are separate and unaffected.
 ## Changing the privacy policy
 
 Edit `privacy/index.html`, give it a new effective date, and push: it's live within a minute. Keep the copy in
-the grail repo (`store/privacy.html`) the same.
+the grail repo (`docs/store/privacy.html`) the same.
 
 ## Licence
 

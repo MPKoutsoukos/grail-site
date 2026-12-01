@@ -63,7 +63,6 @@ code { font: inherit; color: var(--head); }
 .tagline { margin: 1.2rem 0 .2rem; }
 .about { margin: 0 0 1rem; }
 
-
 h2 {
 	margin: 2.2rem 0 .7rem;
 	color: var(--head);
@@ -149,7 +148,6 @@ section { scroll-margin-top: 1rem; }
 	td:nth-child(3), th:nth-child(3) { display: none; }
 	#status .right { display: none; }
 }
-
 
 /* the privacy page */
 main.doc { max-width: 50rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
